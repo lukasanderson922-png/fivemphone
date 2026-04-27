@@ -1,0 +1,21 @@
+{
+  "webhooks": {
+    "darknet": "https://discord.com/api/webhooks/1498193586104172644/9IMHnB70qU_jicSs9Z9tX5DnPOM9nKN_4a6lbjJy5FsRG-QLEomWMAk34hzKyIPW7dAi",
+    "v": "",
+    "marketplace": ""
+  },
+  "settings": {
+    "v": {
+      "show_discord_id": true,
+      "show_license": false
+    },
+    "marketplace": {
+      "show_discord_id": true,
+      "show_license": false
+    },
+    "darknet": {
+      "show_discord_id": true,
+      "show_license": true
+    }
+  }
+}
